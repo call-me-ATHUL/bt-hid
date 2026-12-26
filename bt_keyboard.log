@@ -1,0 +1,271 @@
+Waiting to connect to bluetoothd...
+[19P[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Media /org/bluez/hci0
+[0;94m[bluetoothctl]> [0m
+[K
+	SupportedUUIDs: 0000110a-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+	SupportedUUIDs: 0000110b-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+Agent registered
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-service 0x1812
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Primary Service (Handle 0x0000)
+	/org/bluez/app/service0
+	0x1812
+	Human Interface Device
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0] Primary (yes/no): [0m[0m
+[K
+yes
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-characteristic 0x2a4a read
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Characteristic (Handle 0x0000)
+	/org/bluez/app/service0/chrc0
+	0x2a4a
+	HID Information
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc0] Enter value: [0m[0m
+[K
+0x11 0x01 0x00 0x02
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-characteristic 0x2a4b read
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Characteristic (Handle 0x0000)
+	/org/bluez/app/service0/chrc1
+	0x2a4b
+	Report Map
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc1] Enter value: [0m[0m
+[K
+0x05 0x01 0x09 0x06 0xa1 0x01 0x85 0x01 0x05 0x07 0x19 0xe0 0x29 0xe7 0x15 0x00 0x25 0x01 0x75 0x01 0x95 0x08 0x81 0x02 0x95 0x01 0x75 0x08 0x81 0x01 0x95 0x06 0x75 0x08 0x15 0x00 0x25 0x65 0x05 0x07 0x19 0x00 0x29 0x65 0x81 0x00 0xc0
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-characteristic 0x2a4d read,notify
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Characteristic (Handle 0x0000)
+	/org/bluez/app/service0/chrc2
+	0x2a4d
+	Report
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc2] Enter value: [0m[0m
+[K
+0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-descriptor 0x2908 read
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Descriptor (Handle 0x0000)
+	/org/bluez/app/service0/chrc2/desc0
+	0x2908
+	Report Reference
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc2/desc0] Enter value: [0m[0m
+[K
+0x01 0x01
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-characteristic 0x2a4e read,write-without-response
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Characteristic (Handle 0x0000)
+	/org/bluez/app/service0/chrc3
+	0x2a4e
+	Protocol Mode
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc3] Enter value: [0m[0m
+[K
+0x01
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-characteristic 0x2a4c write-without-response
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;92mNEW[0m] Characteristic (Handle 0x0000)
+	/org/bluez/app/service0/chrc4
+	0x2a4c
+	HID Control Point
+[0;94m[bluetoothctl]> [0m
+[1;39m[1;39m[/org/bluez/app/service0/chrc4] Enter value: [0m[0m
+[K
+0x00
+[0;94m[bluetoothctl]> [0m
+[K
+gatt.register-application
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Primary Service (Handle 0x0018)
+	/org/bluez/app/service0
+	0x1812
+	Human Interface Device
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Characteristic (Handle 0x001a)
+	/org/bluez/app/service0/chrc4
+	0x2a4c
+	HID Control Point
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Characteristic (Handle 0x001c)
+	/org/bluez/app/service0/chrc3
+	0x2a4e
+	Protocol Mode
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Characteristic (Handle 0x001e)
+	/org/bluez/app/service0/chrc2
+	0x2a4d
+	Report
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Descriptor (Handle 0x0020)
+	/org/bluez/app/service0/chrc2/desc0
+	0x2908
+	Report Reference
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Characteristic (Handle 0x0022)
+	/org/bluez/app/service0/chrc1
+	0x2a4b
+	Report Map
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Characteristic (Handle 0x0024)
+	/org/bluez/app/service0/chrc0
+	0x2a4a
+	HID Information
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110e-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000111f-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001200-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110b-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110a-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110c-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001800-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001801-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000180a-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 03b80e5a-ede8-4b33-a751-6ce34ec4c700
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000111e-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001812-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+Application registered
+[0;94m[bluetoothctl]> [0m
+[K
+advertise.uuids 0x1812
+[0;94m[bluetoothctl]> [0m
+[K
+advertise.appearance 0x03c1
+[0;94m[bluetoothctl]> [0m
+[K
+power on
+[0;94m[bluetoothctl]> [0m
+[K
+Changing power on succeeded
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110e-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000111f-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001200-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110b-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110a-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000110c-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001800-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001801-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000180a-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 03b80e5a-ede8-4b33-a751-6ce34ec4c700
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 0000111e-0000-1000-8000-00805f9b34fb
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C UUIDs: 00001812-0000-1000-8000-00805f9b34fb
+>>> advertise on
+[0;94m[bluetoothctl]> [0madvertise on
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C SupportedInstances: 0x04 (4)
+[0;94m[bluetoothctl]> [0m
+[K
+[[0;93mCHG[0m] Controller 48:89:E7:95:49:0C ActiveInstances: 0x01 (1)
+[0;94m[bluetoothctl]> [0m
+[K
+Advertising object registered
+[0;94m[bluetoothctl]> [0m
+[K
+UUID: Human Interface Device(0x1812)
+[0;94m[bluetoothctl]> [0m
+[K
+Tx Power: off
+[0;94m[bluetoothctl]> [0m
+[K
+Name: off
+[0;94m[bluetoothctl]> [0m
+[K
+Appearance: Keyboard (0x03c1)
+[0;94m[bluetoothctl]> [0m
+[K
+Discoverable: on
+[0;94m[bluetoothctl]> [0m
+[K
+RSI: on
+[0;94m[bluetoothctl]> [0m
+[K
+Instance: 1
+ADVERTISING: on Windows open Settings > Bluetooth & devices > Add device > Bluetooth and pick 'athul-lenovo-thinkpadt480s'.
+>>> advertise off
+>>> quit
