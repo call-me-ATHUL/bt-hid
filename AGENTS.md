@@ -10,3 +10,5 @@ Python BLE HoG keyboard: BlueZ HID GATT app sending keystrokes from laptop to Wi
 - `AGENTS.md`
 
 ## Subdirectories (0)
+## Not indexed (generated/dependency/private)
+- `.git/`
